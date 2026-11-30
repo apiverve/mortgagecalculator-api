@@ -1,6 +1,6 @@
 # Mortgage Calculator API - Dart/Flutter Client
 
-Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved.
+Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved. Not financial advice.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_mortgagecalculator.svg)](https://pub.dev/packages/apiverve_mortgagecalculator)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_mortgagecalculator: ^1.2.6
+  apiverve_mortgagecalculator: ^1.2.7
 ```
 
 Then run:
