@@ -1,7 +1,7 @@
 Mortgage Calculator API
 ============
 
-Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved.
+Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved. Not financial advice.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.MortgageCalculator.svg)](https://www.nuget.org/packages/APIVerve.API.MortgageCalculator)
