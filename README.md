@@ -1,6 +1,6 @@
 # [Mortgage Calculator API](https://apiverve.com/marketplace/mortgagecalculator?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved.
+Mortgage Calculator computes monthly and annual loan payments from principal, interest rate, and term. It breaks totals down by principal, interest, property tax, insurance, and HOA dues and returns the loan-to-value ratio, with paid plans adding full amortization schedules, PMI and its removal date, payoff dates, and extra-payment scenarios showing months and interest saved. Not financial advice.
 
 The Mortgage Calculator API provides a simple, reliable way to integrate mortgage calculator functionality into your applications. Built for developers who need production-ready mortgage calculator capabilities without the complexity of building from scratch.
 
